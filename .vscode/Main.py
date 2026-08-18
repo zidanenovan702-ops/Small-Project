@@ -1,0 +1,7 @@
+print("+++ TASK BAR HERO +++")
+print("HERO NAME : " , ("MENRAK"))
+print("CLASS : " , ("BERSEKER"))
+print("LEVEL HERO : ", (90))
+print("PET HERO : " , ("NIGHT DRAGON"))
+print("WEAPONS : " , ("Dual Sword, Nunchakus, Katana"))
+print("=== WELCOME TO THE JUNGLE ===")
